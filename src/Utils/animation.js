@@ -22,7 +22,7 @@ export const tagVariants= {
 	'onscreen': {
 		opacity: 1,
 		y: 0,
-		translation: {
+		transition: {
 			type: 'spring',
 			duration: 2,
 		}
@@ -37,7 +37,7 @@ export const titleVariants= {
 	'onscreen': {
 		opacity: 1,
 		y: 0,
-		translation: {
+		transition: {
 			type: 'spring',
 			duration: 2.2,
 		}
@@ -52,7 +52,7 @@ export const descVariants= {
 	'onscreen': {
 		opacity: 1,
 		y: 0,
-		translation: {
+		transition: {
 			type: 'spring',
 			duration: 2.6,
 			delay: 0.2,

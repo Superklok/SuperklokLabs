@@ -1,5 +1,6 @@
 'use client'
 
+import dynamic from 'next/dynamic';
 import {Navbar} from '@/src/components/Navbar/Navbar';
 import Landing from '@/src/components/Landing/Landing';
 import PromoVid from '@/src/components/PromoVid/PromoVid';
@@ -7,10 +8,17 @@ import OurServices from '@/src/components/OurServices/OurServices';
 import Connect from '@/src/components/Connect/Connect';
 import DevOps from '@/src/components/DevOps/DevOps';
 import About from '@/src/components/About/About';
-import OurContainers from '@/src/components/OurContainers/OurContainers';
 import Footer from '@/src/components/Footer/Footer';
 import {motion, useAnimation} from 'framer-motion';
 import './page.css';
+
+const OurContainers = dynamic(
+	() => import('@/src/components/OurContainers/OurContainers'),
+	{
+		ssr: false,
+		loading: () => <div className="slider-skeleton" style={{ minHeight: '400px' }} />
+	}
+);
 
 export default function Home() {
 	const controls = useAnimation();

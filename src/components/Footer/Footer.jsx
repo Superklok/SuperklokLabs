@@ -18,7 +18,8 @@ const Footer = () => {
 							src='/superklok.png'
 							width={315} 
 							height={75}
-							alt='superklok'/>
+							alt='superklok'
+							loading="eager"/>
 						</a>
 					</div>
 					<span className='text'>Copyright {(new Date().getFullYear())} Superklok Labs</span>

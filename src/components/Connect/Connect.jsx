@@ -56,7 +56,8 @@ const Connect = () => {
 										src={feature.icon} 
 										alt='feature' 
 										width={128} 
-										height={128}/>
+										height={128}
+										style={{ width: "100%", height: "auto" }}/>
 									</a>
 									<a className='c-title' target='_blank' href={feature.link}>{feature.title}</a>
 									<span className='text'>{feature.desc}</span>

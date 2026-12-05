@@ -83,7 +83,7 @@ const About = () => {
 							muted
 							autoPlay
 							controls=''
-							webkit-playsInline
+							webkit-playsinline="true"
 							playsInline>
 								<source src='/contact.mp4' type='video/mp4'/>
 							</motion.video>

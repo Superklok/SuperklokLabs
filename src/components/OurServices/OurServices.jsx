@@ -137,7 +137,7 @@ const OurServices = () => {
 						{/* Right Side */}
 						<div>
 							<span className='s-text'>
-								Whether you'd like to convert simple MS Paint sketches into breathtaking masterpieces with ComfyUIcharacter, or generate eye-catching ad campaigns using ComfyUImarketing, we'll craft the perfect solution for you.
+								Whether you'd like to convert simple MS Paint sketches into breathtaking masterpieces with CharacterToolkitSL, or generate eye-catching ad campaigns using MarketingToolkitSL, we'll craft the perfect solution for you.
 							</span>
 							<span className='s-text'>
 								It starts with sourcing pristine, 100% Commercially Safe training assets then assembling them using experienced ComfyUI techniques to create bleeding-edge generative workflows that stand out from the rest!

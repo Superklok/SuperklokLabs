@@ -27,7 +27,7 @@ const PromoVid = () => {
 					muted 
 					autoPlay 
 					controls=''
-					webkit-playsInline
+					webkit-playsinline="true"
 					playsInline
 					style={{scale}}>
 						<source src='/promo.mp4' type='video/mp4'/>

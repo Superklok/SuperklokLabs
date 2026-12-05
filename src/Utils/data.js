@@ -41,7 +41,7 @@ export const Services = [
 	{
 		icon: '/Services/Frame-0.png',
 		title: 'Hire on Contra',
-		link: 'https://contra.com/Superklok',
+		link: 'https://contra.com/superklok/products',
 	},
 	{
 		icon: '/Services/Frame-1.webp',
@@ -107,7 +107,7 @@ export const DevOpsFeatures = [
 	{
 		icon: '/DevOps/Frame-3.png',
 		title: 'Automation Engineering',
-		link: 'https://contra.com/Superklok',
+		link: 'https://contra.com/superklok/products',
 		desc: 'Architecting, training, and optimizing high-performance ComfyUI workflows tailored to handle your every creative need! We also provide expert troubleshooting, high-quality nodes curation, and state-of-the-art model upgrades to optimize and accelerate the output of your generative technology.',
 	},
 ];

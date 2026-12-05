@@ -1,20 +1,20 @@
-# [SuperklokLabs.com][SuperklokLabs] v1.12.210
+# [Superklok.com][Superklok] v1.34.0
 <br />
 
 ## Basic Root User Deployment Guide For App Evaluation
 ###### This guide is intended for deployment testing purposes & it uses the Root user. Creating a new user is strongly suggested for a production setup.
 <br />
 
-### 1. Deploy a Cloud Compute Ubuntu 22.04 server from Vultr named "SuperklokLabs".
+### 1. Deploy a Cloud Compute `Ubuntu 24.04 LTS` server from Vultr named "SuperklokLabs".
 <br />
 
-### 2. Open a PowerShell (as Admin) terminal & connect to your SuperklokLabs server's IP address via SSH:
+### 2. Open PowerShell (as Admin) & connect to your server's IP address via SSH:
 
 ```Bash
-ssh root@enter.SuperklokLabs.IP.address
+ssh root@your.server.IP.address
 ```
 
-- **Enter the password provided by Vultr on the SuperklokLabs server page & follow all prompts until connected.**
+- **Enter the password provided by Vultr on your server overview page & follow all prompts until connected.**
 
 <br />
 
@@ -50,7 +50,7 @@ sudo ufw allow http
 sudo ufw allow https
 ```
 
-- **Restart the SuperklokLabs server then reconnect via SSH (repeat step 2).**
+- **Restart your server then reconnect via SSH (repeat step 2).**
 
 ```Bash
 sudo reboot
@@ -139,7 +139,7 @@ nano .bashrc
 - **Add the following to the top of the file:**
 
 ```Bash
-export PORT="ThePortSuperklokLabsIsRunningOn"
+export PORT="3000"
 ```
 
 ```Bash
@@ -197,7 +197,7 @@ sudo nano /etc/nginx/sites-available/default
 ```JavaScript
 server_name yourwebsite.com www.yourwebsite.com;
     location / {
-        proxy_pass http://localhost:ThePortSuperklokLabsIsRunningOn;
+        proxy_pass http://localhost:3000;
         proxy_http_version 1.1;
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection 'upgrade';
@@ -284,9 +284,8 @@ exit
 [<img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />][docker] [<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />][nginx] [<img src="https://img.shields.io/static/v1?style=for-the-badge&message=Let%E2%80%99s+Encrypt&color=003A70&logo=Let%E2%80%99s+Encrypt&logoColor=FFFFFF&label=" />][letsencrypt] [<img src="https://img.shields.io/static/v1?style=for-the-badge&message=Vultr&color=007BFC&logo=Vultr&logoColor=FFFFFF&label=" />][vultr]
 
 <br />
-<br />
 
-[SuperklokLabs]: https://superklok.com/
+[Superklok]: https://superklok.com/
 [javascript]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
 [css]: https://developer.mozilla.org/en-US/docs/Web/CSS
 [html]: https://developer.mozilla.org/en-US/docs/Web/HTML
@@ -300,3 +299,7 @@ exit
 [nginx]: https://docs.nginx.com/
 [letsencrypt]: https://certbot.eff.org/
 [vultr]: https://www.vultr.com/
+
+---
+
+💡 *If you find this project useful, reach out via [Upwork](https://www.upwork.com/freelancers/~01a2b86360ffeb733e)/[Contra](https://contra.com/Superklok) to hire Superklok Labs today!*
