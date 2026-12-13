@@ -168,23 +168,23 @@ const SlickSlider = () => {
 										</div>
 										{/* Bottom Half */}
 										<div className="slide-bottom">
-											<div className="slide-docker">
-												<a target="_blank" rel="noreferrer" href={container.docker}>
+											<div className="slide-promo">
+												<a target="_blank" rel="noreferrer" href={container.promo}>
 													<Image
-														alt="docker"
+														alt="promo"
 														width={90}
 														height={90}
-														src={container.dockerImg}
+														src={container.promoImg}
 													/>
 												</a>
 											</div>
-											<div className="slide-github">
-												<a target="_blank" rel="noreferrer" href={container.github}>
+											<div className="slide-promo2">
+												<a target="_blank" rel="noreferrer" href={container.promo2}>
 													<Image
-														alt="github"
+														alt="promo2"
 														width={90}
 														height={90}
-														src={container.githubImg}
+														src={container.promo2Img}
 													/>
 								                </a>
 											</div>

@@ -1,4 +1,4 @@
-# [Superklok.com][Superklok] v1.34.0
+# [Superklok.com][Superklok] v1.97.0
 <br />
 
 ## Basic Root User Deployment Guide For App Evaluation
@@ -82,7 +82,7 @@ node --version
 
 <br />
 
-### 6. Clone the SuperklokLabs GitHub repository to the SuperklokLabs server:
+### 6. Clone the SuperklokLabs GitHub repository to the server:
 
 ```Bash
 cd ~/
@@ -170,7 +170,7 @@ pm2 start npm --name SuperklokLabs -- run start -- -p 3000
 
 <br />
 
-### 9. Setup a start script to automatically start the app if the SuperklokLabs server is restarted:
+### 9. Setup a start script to automatically start the app if the server is restarted:
 
 ```Bash
 pm2 startup
@@ -218,7 +218,7 @@ sudo service nginx restart
 
 <br />
 
-### 11. Update your DNS "A" records for "yourwebsite.com" & "www.yourwebsite.com" with the SuperklokLabs server IP address.
+### 11. Update your DNS "A" records for "yourwebsite.com" & "www.yourwebsite.com" with the server IP address.
 <br />
 
 ### 12. Setup SSL with LetsEncrypt:
@@ -246,13 +246,13 @@ sudo certbot --nginx -d yourwebsite.com -d www.yourwebsite.com
 certbot renew --dry-run
 ```
 
-- **Test the PM2 startup script by restarting the SuperklokLabs server:**
+- **Test the PM2 startup script by restarting the server:**
 
 ```Bash
 sudo reboot
 ```
 
-- **Then reconnect to the SuperklokLabs server via SSH (repeat step 2).**
+- **Then reconnect to the server via SSH (repeat step 2).**
 - **Check PM2 to make sure SuperklokLabs is still running:**
 
 ```Bash
@@ -302,4 +302,4 @@ exit
 
 ---
 
-💡 *If you find this project useful, reach out via [Upwork](https://www.upwork.com/freelancers/~01a2b86360ffeb733e)/[Contra](https://contra.com/Superklok) to hire Superklok Labs today!*
+💡 *If you find this project useful, reach out via [Upwork](https://www.upwork.com/freelancers/~01a2b86360ffeb733e)/[Contra](https://contra.com/superklok/products) to hire Superklok Labs today!*

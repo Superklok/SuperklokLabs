@@ -2,9 +2,9 @@ import React from 'react';
 import SlickSlider from './SlickSlider';
 import {motion} from 'framer-motion';
 import {descVariants, tagVariants, titleVariants} from '@/src/Utils/animation';
-import './OurContainers.css';
+import './Products.css';
 
-const OurContainers = () => {
+const Products = () => {
 	return (
 		<div className='oc-wrapper'>
 			<div className='container'>
@@ -14,7 +14,7 @@ const OurContainers = () => {
 						variants={tagVariants}
 						initial='offscreen'
 						whileInView={'onscreen'}
-						className='tag'>Code</motion.span>
+						className='tag'>Products</motion.span>
 						<motion.span 
 						initial='offscreen'
 						whileInView={'onscreen'}
@@ -24,7 +24,17 @@ const OurContainers = () => {
 						initial='offscreen'
 						whileInView={'onscreen'}
 						variants={descVariants}
-						className='desc'>Download them for FREE</motion.span>
+						className='desc'>
+						<div className='oc-desc'>
+							<span>Bespoke versions available on</span>
+							<span>&nbsp;</span>
+							<span><a
+								target='_blank'
+								className='oc-link'
+								href='https://www.upwork.com/freelancers/~01a2b86360ffeb733e'
+							>Upwork</a></span>
+						</div>
+						</motion.span>
 					</div>
 				</div>
 
@@ -40,4 +50,4 @@ const OurContainers = () => {
 	)
 }
 
-export default OurContainers;
+export default Products;

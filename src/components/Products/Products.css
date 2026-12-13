@@ -25,6 +25,20 @@
 	max-width: 375px;
 }
 
+.oc-desc {
+	display: flex;
+	flex-direction: row;
+	margin-bottom: 1.5rem;
+}
+
+.oc-link {
+	color: var(--text-color);
+	-webkit-text-stroke: 1px rgba(0, 230, 227, 0.8);
+	text-shadow: 0 0 10px rgba(0, 230, 227, 0.8);
+	font-size: 1.8rem;
+	text-decoration: none;
+}
+
 .slick-slider {
 	margin-bottom: 1.25rem;
 }
@@ -88,13 +102,13 @@
 	margin-top: auto;
 }
 
-.slide-docker {
+.slide-promo {
 	display: flex;
 	align-items: center;
 	justify-content: center;
 }
 
-.slide-github {
+.slide-promo2 {
 	display: flex;
 	flex-direction: column;
 }

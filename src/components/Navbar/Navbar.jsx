@@ -45,7 +45,7 @@ export const Navbar = () => {
 								<span>About</span>
 							</Link>
 							<Link to='oc-wrapper' spy smooth offset={100}>
-								<span>Code</span>
+								<span>Products</span>
 							</Link>
 						</div>
 					</div>
@@ -109,7 +109,7 @@ export const Navbar = () => {
 					spy
 					smooth
 					offset={100}>
-						<span>Code</span>
+						<span>Products</span>
 					</Link>
 				</div>
 			</div>

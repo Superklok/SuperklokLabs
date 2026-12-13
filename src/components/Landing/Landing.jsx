@@ -106,7 +106,9 @@ const Landing = () => {
 							> Professional Music Production</a> & Creative Studio Services.
 						</div>
 						<div className='l-promo'>
-							Ace coding interviews with this
+							<span className='l-arrow'>⤵︎</span>
+							<span>100% Commercially Usable</span>
+							<span>⤵︎</span>
 						</div>
 						<div className="l-button">
 							<PromoButton/>

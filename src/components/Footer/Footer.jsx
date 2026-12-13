@@ -8,7 +8,11 @@ const Footer = () => {
 		<div className='f-wrapper'>
 			<div className="container">
 				<div className="f-container">
-					<span className='f-promo'>Ace coding interviews with this</span>
+					<div className='f-promo'>
+						<span className='f-arrow'>⤵︎</span>
+						<span>100% Commercially Usable</span>
+						<span>⤵︎</span>
+					</div>
 					<div className='f-button'>
 						<PromoButton/>
 					</div>

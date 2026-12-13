@@ -76,10 +76,16 @@
 
 .l-promo {
 	display: flex;
-	flex-direction: column;
-	gap: 2rem;
+	align-items: center;
+	flex-direction: row;
+	gap: 0.2rem;
 	color: var(--third-color);
 	font-size: 3.2rem;
+}
+
+.l-arrow {
+	display: inline-block;
+	transform: scaleX(-1);
 }
 
 .l-title>:nth-child(3) {
@@ -177,7 +183,6 @@
 	}
 	.l-promo {
 		font-size: 2.2rem !important;
-		gap: 1.5rem !important;
 	}
 	.l-promo {
 		padding-left: 4.5rem !important;

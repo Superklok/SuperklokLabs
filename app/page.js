@@ -6,14 +6,14 @@ import Landing from '@/src/components/Landing/Landing';
 import PromoVid from '@/src/components/PromoVid/PromoVid';
 import OurServices from '@/src/components/OurServices/OurServices';
 import Connect from '@/src/components/Connect/Connect';
-import DevOps from '@/src/components/DevOps/DevOps';
+import Specialties from '@/src/components/Specialties/Specialties';
 import About from '@/src/components/About/About';
 import Footer from '@/src/components/Footer/Footer';
 import {motion, useAnimation} from 'framer-motion';
 import './page.css';
 
-const OurContainers = dynamic(
-	() => import('@/src/components/OurContainers/OurContainers'),
+const Products = dynamic(
+	() => import('@/src/components/Products/Products'),
 	{
 		ssr: false,
 		loading: () => <div className="slider-skeleton" style={{ minHeight: '400px' }} />
@@ -40,7 +40,7 @@ export default function Home() {
 			>
 				<Connect/>
 			</motion.div>
-			<DevOps/>
+			<Specialties/>
 			<motion.div
 			onViewportEnter={()=> controls.start({
 				backgroundColor: 'var(--primary-color)'
@@ -52,7 +52,7 @@ export default function Home() {
 			>
 				<About/>
 			</motion.div>
-			<OurContainers/>
+			<Products/>
 			<Footer/>
 		</motion.div>
 	);

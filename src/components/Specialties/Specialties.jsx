@@ -1,11 +1,11 @@
 import React from 'react';
 import Image from 'next/image';
 import {motion} from 'framer-motion';
-import {DevOpsFeatures} from '@/src/Utils/data';
+import {SpecialtiesFeatures} from '@/src/Utils/data';
 import {tagVariants, titleVariants} from '@/src/Utils/animation';
-import './DevOps.css';
+import './Specialties.css';
 
-const DevOps = () => {
+const Specialties = () => {
 	const featureVariants = {
 		offscreen: {
 			scale: 0.5,
@@ -43,7 +43,7 @@ const DevOps = () => {
 
 					<div className='dop-features'>
 						{
-							DevOpsFeatures.map((feature, i)=> (
+							SpecialtiesFeatures.map((feature, i)=> (
 								<motion.div
 								variants={featureVariants}
 								initial='offscreen'
@@ -89,4 +89,4 @@ const DevOps = () => {
 	)
 }
 
-export default DevOps;
+export default Specialties;
